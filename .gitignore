@@ -1,0 +1,19 @@
+# Local downloaded installers
+downloads/
+*.msix
+*.dmg
+*.zip
+*.vsix
+*.exe
+SHA256SUMS.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

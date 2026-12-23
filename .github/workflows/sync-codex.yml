@@ -1,0 +1,73 @@
+name: Sync Codex Installers
+
+on:
+  schedule:
+    # Daily at 04:00 UTC (12:00 CST)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      keep_count:
+        description: "Number of latest stable versions to sync"
+        required: false
+        default: "5"
+      include_desktop:
+        description: "Include Desktop App installers (macOS zip / Windows msix)"
+        required: false
+        type: boolean
+        default: true
+      platforms:
+        description: "Comma-separated VS Code target platforms"
+        required: false
+        default: "win32-x64,win32-arm64,darwin-arm64,darwin-x64,linux-x64,linux-arm64"
+      dry_run:
+        description: "Dry run (only update metadata & README, do not upload releases)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-codex
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run sync script
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          ARGS="--repo ${{ github.repository }} --keep-count ${{ inputs.keep_count || '5' }} --platforms ${{ inputs.platforms || 'win32-x64,win32-arm64,darwin-arm64,darwin-x64,linux-x64,linux-arm64' }}"
+          if [ "${{ inputs.include_desktop || 'true' }}" = "true" ]; then
+            ARGS="$ARGS --include-desktop"
+          fi
+          if [ "${{ inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run --update-docs"
+          fi
+          python3 scripts/sync_codex.py $ARGS
+
+      - name: Commit updated README and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain README.md manifest.json)" ]; then
+            git add README.md manifest.json
+            git commit -m "chore: update Codex installer index"
+            git push
+          else
+            echo "No index changes to commit."
+          fi
