@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 07:14 UTC",
-  "repository": "Pasquale-Depietro/codex",
+  "updated_at": "2026-12-23 08:23 UTC",
+  "repository": "Pasquale-Depietro/codex-installers",
   "windows_latest": {
     "schemaVersion": 1,
     "buildVersion": "26.1218.6710.0",
@@ -13,7 +13,7 @@
       "version": "26.1218.51550",
       "tag": "v26.1218.51550",
       "date": "2026-12-23T03:23:28.53Z",
-      "synced": false,
+      "synced": true,
       "assets": [
         {
           "name": "codex-vscode-26.1218.51550-win32-x64.vsix",
@@ -22,7 +22,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=win32-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 482021391,
+          "sha256": "686f6e80e8d2699363e2262e1aac20709617d290dba9eaa434332be5e09a8f5a"
         },
         {
           "name": "codex-vscode-26.1218.51550-win32-arm64.vsix",
@@ -31,7 +32,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=win32-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 469706428,
+          "sha256": "c7b99c22312561476099afc3dc5fcea4d542a855bb3d443e9345521ea479eea3"
         },
         {
           "name": "codex-vscode-26.1218.51550-darwin-arm64.vsix",
@@ -40,7 +42,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=darwin-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 453467672,
+          "sha256": "954dfc912f4bd93f23c36703874b75499ca94cdb87ce09c5bcba154b9b607423"
         },
         {
           "name": "codex-vscode-26.1218.51550-darwin-x64.vsix",
@@ -49,7 +52,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=darwin-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 463250648,
+          "sha256": "f3b2a1c606dbb2e14282732db112d836ca89c26362d7ece84d619e68b3c1f2c6"
         },
         {
           "name": "codex-vscode-26.1218.51550-linux-x64.vsix",
@@ -58,7 +62,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=linux-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 468780163,
+          "sha256": "86714dd4d9086715bb453597ecc926e6a2b0c91eb8ae0cb5e731a51f40d031fc"
         },
         {
           "name": "codex-vscode-26.1218.51550-linux-arm64.vsix",
@@ -67,7 +72,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.51550/vspackage?targetPlatform=linux-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 472852200,
+          "sha256": "649d0d46407a755782125be761c2263ffb9d167eb36d976275b6104844cf5e47"
         },
         {
           "name": "ChatGPT-darwin-arm64-26.1218.51550.zip",
@@ -76,7 +82,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 746947955
+          "size": 746947955,
+          "sha256": "c8dac12ed4fc2bfb8cb8c4cffde6069229f1a1e70ec3d6f550afd621dc13299b"
         },
         {
           "name": "ChatGPT-darwin-x64-26.1218.51550.zip",
@@ -85,7 +92,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.51550.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 763598292
+          "size": 763598292,
+          "sha256": "e6bdc0a5b4266bd04a023f5f6930dd4fee97dacd7087c6bb6917f8597efdfad1"
         },
         {
           "name": "ChatGPT-win32-x64-26.1218.51550.msix",
@@ -94,7 +102,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix",
           "compressed": false,
           "expect_zip": false,
-          "size": 781693486
+          "size": 781693486,
+          "sha256": "c784cd8f3c195f21e593a54f6b918727a4b257af7b148655e08d5ada595d0bf4"
         },
         {
           "name": "ChatGPT-win32-arm64-26.1218.51550.msix",
@@ -103,7 +112,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-arm64.msix",
           "compressed": false,
           "expect_zip": false,
-          "size": 805548305
+          "size": 805548305,
+          "sha256": "0b848043e46a3eb009cb0b6f9529f3f542b3f7f1019c259edf95ad64ea07ae8a"
         },
         {
           "name": "ChatGPT-License-26.1218.51550.xml",
@@ -112,7 +122,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-License.xml",
           "compressed": false,
           "expect_zip": false,
-          "size": 2621
+          "size": 2621,
+          "sha256": "c26569dbc30c1f630d49a9bd305b6496b1a467319f495b21d1fc7919d3c0481a"
         }
       ]
     },
@@ -120,7 +131,7 @@
       "version": "26.1218.42203",
       "tag": "v26.1218.42203",
       "date": "2026-12-22T17:59:05.407Z",
-      "synced": false,
+      "synced": true,
       "assets": [
         {
           "name": "codex-vscode-26.1218.42203-win32-x64.vsix",
@@ -129,7 +140,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=win32-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 482023030,
+          "sha256": "874a68defdeece3fd8af18af7416ae2802ab64e0552cb5c1c68ff83b7f5c2520"
         },
         {
           "name": "codex-vscode-26.1218.42203-win32-arm64.vsix",
@@ -138,7 +150,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=win32-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 469723471,
+          "sha256": "448321c344164dd5c4e769808606a382b1b54da1f2806275ef252c64fb9d1556"
         },
         {
           "name": "codex-vscode-26.1218.42203-darwin-arm64.vsix",
@@ -147,7 +160,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=darwin-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 453455984,
+          "sha256": "cc03fcbbf70aa87e5bb4ef745139297f54b452ddc3480768183078d933b6778c"
         },
         {
           "name": "codex-vscode-26.1218.42203-darwin-x64.vsix",
@@ -156,7 +170,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=darwin-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 463276004,
+          "sha256": "08815331ad294920f3b77e612d9864708d4ee54263737eba617243065df14273"
         },
         {
           "name": "codex-vscode-26.1218.42203-linux-x64.vsix",
@@ -165,7 +180,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=linux-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 468746799,
+          "sha256": "8c4ed4062dd1ba1e1c7925edce95345a74257443bc2b6226d8e7d01a84457334"
         },
         {
           "name": "codex-vscode-26.1218.42203-linux-arm64.vsix",
@@ -174,7 +190,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.42203/vspackage?targetPlatform=linux-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 472834589,
+          "sha256": "fe9a5e635100358b86d8062767e643c28b01fd138de26ec770f0887b598149cd"
         },
         {
           "name": "ChatGPT-darwin-arm64-26.1218.42203.zip",
@@ -183,7 +200,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.42203.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 746923703
+          "size": 746923703,
+          "sha256": "c29daddbbfee77613fb01fd17740d09a851e10795064a6216086036274f81f6b"
         },
         {
           "name": "ChatGPT-darwin-x64-26.1218.42203.zip",
@@ -192,7 +210,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.42203.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 763580048
+          "size": 763580048,
+          "sha256": "2ef8c4773408f034ad8f0bbc935502ab2c07e4a7be261a90093ab370d1117767"
         }
       ]
     },
@@ -200,7 +219,7 @@
       "version": "26.1215.61830",
       "tag": "v26.1215.61830",
       "date": "2026-12-21T14:30:14.64Z",
-      "synced": false,
+      "synced": true,
       "assets": [
         {
           "name": "codex-vscode-26.1215.61830-win32-x64.vsix",
@@ -209,7 +228,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=win32-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 474035995,
+          "sha256": "36c148f57e70ae25e0d0c16a4504b709c1b363fc15d5727f85e2d96751df2758"
         },
         {
           "name": "codex-vscode-26.1215.61830-win32-arm64.vsix",
@@ -218,7 +238,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=win32-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 461694204,
+          "sha256": "51386f042e0e62c558a3a7082ebf0aa0a81e2fc1d50126e38d6e5e9112d820e9"
         },
         {
           "name": "codex-vscode-26.1215.61830-darwin-arm64.vsix",
@@ -227,7 +248,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=darwin-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 445368148,
+          "sha256": "2963d9efec8347ab40f18e9cdefb3237e64848a58847c3de1911126ac4e410d6"
         },
         {
           "name": "codex-vscode-26.1215.61830-darwin-x64.vsix",
@@ -236,7 +258,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=darwin-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 455076007,
+          "sha256": "722b506d3bb622e18d8a49930cea18c71d16849caf5a1f3cc01d96632d648bad"
         },
         {
           "name": "codex-vscode-26.1215.61830-linux-x64.vsix",
@@ -245,7 +268,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=linux-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 460893186,
+          "sha256": "865dd3a47aec2778bd364353eea2a0cfb9ccd352844b7c04df31215080a6afe2"
         },
         {
           "name": "codex-vscode-26.1215.61830-linux-arm64.vsix",
@@ -254,7 +278,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.61830/vspackage?targetPlatform=linux-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 465022372,
+          "sha256": "f7074b428a9a6041fcc2d71422e378b2e2b043b4f86763abe408d7bcee3c6598"
         },
         {
           "name": "ChatGPT-darwin-arm64-26.1215.61830.zip",
@@ -263,7 +288,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 746241968
+          "size": 746241968,
+          "sha256": "84d8e11a6dace2518e60f03845df37f9f998aaef3629c532264940330c425142"
         },
         {
           "name": "ChatGPT-darwin-x64-26.1215.61830.zip",
@@ -272,7 +298,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1215.61830.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 763540676
+          "size": 763540676,
+          "sha256": "1004b75b6dce90d93d1e9a3ccdd426089e2738637381ae718a64213dcfaba28b"
         }
       ]
     },
@@ -280,7 +307,7 @@
       "version": "26.1215.41732",
       "tag": "v26.1215.41732",
       "date": "2026-12-19T05:44:13.227Z",
-      "synced": false,
+      "synced": true,
       "assets": [
         {
           "name": "codex-vscode-26.1215.41732-win32-x64.vsix",
@@ -289,7 +316,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=win32-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 473987648,
+          "sha256": "04630416fa3b660d68f3f862151d99bf9880afc5c2f9355caea4c3330a3d0daf"
         },
         {
           "name": "codex-vscode-26.1215.41732-win32-arm64.vsix",
@@ -298,7 +326,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=win32-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 461739365,
+          "sha256": "c445cbfd35b72a97a2dc22103248121399e11e1d98cff0bf58cce000e30fb8ad"
         },
         {
           "name": "codex-vscode-26.1215.41732-darwin-arm64.vsix",
@@ -307,7 +336,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=darwin-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 445363422,
+          "sha256": "dde80464e5e9181f2f19ea100c5839825bf5e631be4e8e7189bd79fa3ff0a16b"
         },
         {
           "name": "codex-vscode-26.1215.41732-darwin-x64.vsix",
@@ -316,7 +346,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=darwin-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 455106436,
+          "sha256": "57aab76f11032ce088c8698ec2d3dfe6687bd756ae0a5ec685b67145f1a1935c"
         },
         {
           "name": "codex-vscode-26.1215.41732-linux-x64.vsix",
@@ -325,7 +356,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=linux-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 460946452,
+          "sha256": "a87e409bf2854074e5aa2ad07e0eb97a2854f91e5588e95e809d340f4f407013"
         },
         {
           "name": "codex-vscode-26.1215.41732-linux-arm64.vsix",
@@ -334,7 +366,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.41732/vspackage?targetPlatform=linux-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 464968712,
+          "sha256": "d57384a04b5f1904e7c8b8013b77068c0e7027bf14690669ae97bf23553b683d"
         },
         {
           "name": "ChatGPT-darwin-arm64-26.1215.41732.zip",
@@ -343,7 +376,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.41732.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 746238987
+          "size": 746238987,
+          "sha256": "a2afcb283cd841ed70979664b9de7d114f62f70d920076f7cd447fbfcc12b6a8"
         },
         {
           "name": "ChatGPT-darwin-x64-26.1215.41732.zip",
@@ -352,7 +386,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1215.41732.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 763561401
+          "size": 763561401,
+          "sha256": "144c5aa444bca96d5036593b6a00ca62a6b43eff835560cebdb97b36e90b4fba"
         }
       ]
     },
@@ -360,7 +395,7 @@
       "version": "26.1215.40051",
       "tag": "v26.1215.40051",
       "date": "2026-12-18T18:13:39.423Z",
-      "synced": false,
+      "synced": true,
       "assets": [
         {
           "name": "codex-vscode-26.1215.40051-win32-x64.vsix",
@@ -369,7 +404,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=win32-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 473971938,
+          "sha256": "90f789dba4f7928a34c6c136c623e5b9a1a2a94e8f03ec8d3ba2c21072688d0c"
         },
         {
           "name": "codex-vscode-26.1215.40051-win32-arm64.vsix",
@@ -378,7 +414,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=win32-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 461723655,
+          "sha256": "8af84f6a4feb25825ccb32d3e77246e5d4f9d4e96f4f1db542aa49933f57c8dc"
         },
         {
           "name": "codex-vscode-26.1215.40051-darwin-arm64.vsix",
@@ -387,7 +424,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=darwin-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 445347712,
+          "sha256": "3f9130f368f220d379731b585e8585f7910afac9ccdf86e22a88e493571e7050"
         },
         {
           "name": "codex-vscode-26.1215.40051-darwin-x64.vsix",
@@ -396,7 +434,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=darwin-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 455090726,
+          "sha256": "d472b6f0532898f2d74dee647865b3700ece1f9399ed79abba1201c605fd7ccf"
         },
         {
           "name": "codex-vscode-26.1215.40051-linux-x64.vsix",
@@ -405,7 +444,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=linux-x64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 460930742,
+          "sha256": "8d18d44b087c8cde1ffade5011fc4b69b7803cf3e4a7ea103703386c587a687f"
         },
         {
           "name": "codex-vscode-26.1215.40051-linux-arm64.vsix",
@@ -414,7 +454,8 @@
           "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1215.40051/vspackage?targetPlatform=linux-arm64",
           "compressed": true,
           "expect_zip": true,
-          "size": null
+          "size": 464953002,
+          "sha256": "c8b3b98cfec3804c6a209464972ee47fda1e9923cbc3ab39b875219844c55e1a"
         },
         {
           "name": "ChatGPT-darwin-arm64-26.1215.40051.zip",
@@ -423,7 +464,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.40051.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 746215550
+          "size": 746215550,
+          "sha256": "86d18f3dc2035b8f48ea17ede0910a28cfc353ad0bbc42e63eaf6509eaf115e1"
         },
         {
           "name": "ChatGPT-darwin-x64-26.1215.40051.zip",
@@ -432,7 +474,8 @@
           "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1215.40051.zip",
           "compressed": false,
           "expect_zip": true,
-          "size": 763537853
+          "size": 763537853,
+          "sha256": "d8f234b750fbe634b14c22fb33e715648e9659928b53036cac5df9405cd5cc4a"
         }
       ]
     }
