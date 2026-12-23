@@ -315,11 +315,11 @@ def load_manifest() -> dict[str, Any]:
             return json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
         except Exception:
             pass
-    return {"updated_at": "", "repository": "Pasquale-Depietro/codex", "releases": []}
+    return {"updated_at": "", "repository": "Pasquale-Depietro/codex-installers", "releases": []}
 
 
 def render_readme(manifest: dict[str, Any]) -> str:
-    repo = manifest.get("repository", "Pasquale-Depietro/codex")
+    repo = manifest.get("repository", "Pasquale-Depietro/codex-installers")
     updated = manifest.get("updated_at") or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     releases = manifest.get("releases", [])
     win_info = manifest.get("windows_latest") or {}
@@ -327,7 +327,7 @@ def render_readme(manifest: dict[str, Any]) -> str:
     lines = [
         "# OpenAI Codex 安装包归档仓库",
         "",
-        "自动收集并归档 **OpenAI Codex / ChatGPT 桌面端** 与 **VS Code 扩展 (`openai.chatgpt`)** 最近 **5 个稳定版本**的安装包到 [GitHub Releases](../../releases)。",
+        "持续收集并永久归档 **OpenAI Codex / ChatGPT 桌面端** 与 **VS Code 扩展 (`openai.chatgpt`)** 各历史稳定版本的安装包到 [GitHub Releases](../../releases)。",
         "",
         f"> 最后更新：`{updated}`",
         "",
@@ -416,9 +416,9 @@ def render_readme(manifest: dict[str, Any]) -> str:
             "",
             "仓库已内置工作流 [`.github/workflows/sync-codex.yml`](.github/workflows/sync-codex.yml)：",
             "- **定时运行**：每天 UTC `04:00`（北京时间 `12:00`）自动检测新版本并上传到 GitHub Releases。",
-            "- **手动触发**：进入仓库 `Actions` → `Sync Codex Installers` → `Run workflow`，可自定义保留版本数、是否包含桌面端、以及目标平台。",
+            "- **手动触发**：进入仓库 `Actions` → `Sync Codex Installers` → `Run workflow`，可自定义单次巡检版本数、是否包含桌面端、以及目标平台。",
             "",
-            "首次推送本仓库后，手动触发一次 `Run workflow` 即可完成全部 5 个稳定版本安装包向 Releases 的归档。",
+            "已归档到 Releases 的历史稳定版本会永久保留在版本目录中，方便随时按需回退。",
             "",
         ]
     )
@@ -428,7 +428,7 @@ def render_readme(manifest: dict[str, Any]) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Sync Codex installers to GitHub Releases")
-    parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "Pasquale-Depietro/codex"))
+    parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "Pasquale-Depietro/codex-installers"))
     parser.add_argument("--keep-count", type=int, default=5)
     parser.add_argument("--platforms", default=",".join(DEFAULT_PLATFORMS))
     parser.add_argument("--include-desktop", action="store_true", default=False)

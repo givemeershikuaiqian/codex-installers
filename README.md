@@ -1,6 +1,6 @@
 # OpenAI Codex 安装包归档仓库
 
-自动收集并归档 **OpenAI Codex / ChatGPT 桌面端** 与 **VS Code 扩展 (`openai.chatgpt`)** 最近 **5 个稳定版本**的安装包到 [GitHub Releases](../../releases)。
+持续收集并永久归档 **OpenAI Codex / ChatGPT 桌面端** 与 **VS Code 扩展 (`openai.chatgpt`)** 各历史稳定版本的安装包到 [GitHub Releases](../../releases)。
 
 > 最后更新：`2026-12-23 08:23 UTC`
 
@@ -47,6 +47,6 @@ Add-AppxPackage -Path .\ChatGPT-win32-x64-<version>.msix
 
 仓库已内置工作流 [`.github/workflows/sync-codex.yml`](.github/workflows/sync-codex.yml)：
 - **定时运行**：每天 UTC `04:00`（北京时间 `12:00`）自动检测新版本并上传到 GitHub Releases。
-- **手动触发**：进入仓库 `Actions` → `Sync Codex Installers` → `Run workflow`，可自定义保留版本数、是否包含桌面端、以及目标平台。
+- **手动触发**：进入仓库 `Actions` → `Sync Codex Installers` → `Run workflow`，可自定义单次巡检版本数、是否包含桌面端、以及目标平台。
 
-首次推送本仓库后，手动触发一次 `Run workflow` 即可完成全部 5 个稳定版本安装包向 Releases 的归档。
+已归档到 Releases 的历史稳定版本会永久保留在版本目录中，方便随时按需回退。
