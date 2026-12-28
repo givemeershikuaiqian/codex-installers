@@ -2,7 +2,7 @@
 
 持续收集并永久归档 **OpenAI Codex / ChatGPT 桌面端** 与 **VS Code 扩展 (`openai.chatgpt`)** 各历史稳定版本的安装包到 [GitHub Releases](../../releases)。
 
-> 最后更新：`2026-12-27 10:58 UTC`
+> 最后更新：`2026-12-28 12:51 UTC`
 
 ## 版本目录
 
