@@ -1,14 +1,132 @@
 {
-  "updated_at": "2026-12-28 12:51 UTC",
+  "updated_at": "2026-12-29 12:15 UTC",
   "repository": "givemeershikuaiqian/codex-installers",
   "windows_latest": {
     "schemaVersion": 1,
-    "buildVersion": "26.1218.6710.0",
+    "buildVersion": "26.1218.14179.0",
     "storeProductId": "9PLM9XGG6VKS",
     "packageIdentity": "OpenAI.Codex",
-    "releaseVersion": "26.1218.51550"
+    "releaseVersion": "26.1218.102019"
   },
   "releases": [
+    {
+      "version": "26.1218.102019",
+      "tag": "v26.1218.102019",
+      "date": "2026-12-28T17:30:21.943Z",
+      "synced": true,
+      "assets": [
+        {
+          "name": "codex-vscode-26.1218.102019-win32-x64.vsix",
+          "kind": "vscode",
+          "platform": "win32-x64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=win32-x64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 482022506,
+          "sha256": "926adb822ffdb35ae5bd5027e3b87e1a49d759d345e1debc72d1028f389aae50"
+        },
+        {
+          "name": "codex-vscode-26.1218.102019-win32-arm64.vsix",
+          "kind": "vscode",
+          "platform": "win32-arm64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=win32-arm64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 469707543,
+          "sha256": "2250718eb263b01c380eee0a1883059ad1344e23216510fedbe967a5c7f03a63"
+        },
+        {
+          "name": "codex-vscode-26.1218.102019-darwin-arm64.vsix",
+          "kind": "vscode",
+          "platform": "darwin-arm64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=darwin-arm64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 453468788,
+          "sha256": "38517df83dab8ce750c7e8ac38ed633fba158bf6ed79eb6a1ea4879b380c4199"
+        },
+        {
+          "name": "codex-vscode-26.1218.102019-darwin-x64.vsix",
+          "kind": "vscode",
+          "platform": "darwin-x64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=darwin-x64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 463251764,
+          "sha256": "00ec9c9236cdbd71fceaf9123fe439bacebe7967a6305b7882ab30617b7d15d7"
+        },
+        {
+          "name": "codex-vscode-26.1218.102019-linux-x64.vsix",
+          "kind": "vscode",
+          "platform": "linux-x64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=linux-x64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 468781279,
+          "sha256": "ad89067eb1b8e143904a8c76e85ea21c8f2feb0fa38318dabdc34b971a28e6d0"
+        },
+        {
+          "name": "codex-vscode-26.1218.102019-linux-arm64.vsix",
+          "kind": "vscode",
+          "platform": "linux-arm64",
+          "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/openai/vsextensions/chatgpt/26.1218.102019/vspackage?targetPlatform=linux-arm64",
+          "compressed": true,
+          "expect_zip": true,
+          "size": 472853316,
+          "sha256": "4575c3d648f946631953fa584131e93e60f0732c2abae74fbcea0d4af492172a"
+        },
+        {
+          "name": "ChatGPT-darwin-arm64-26.1218.102019.zip",
+          "kind": "desktop-macos",
+          "platform": "darwin-arm64",
+          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.102019.zip",
+          "compressed": false,
+          "expect_zip": true,
+          "size": 746945049,
+          "sha256": "83c14e62bf4930b4bdc5b4c9898b6d4db389dbd9c1c976a88b4837afef9372cd"
+        },
+        {
+          "name": "ChatGPT-darwin-x64-26.1218.102019.zip",
+          "kind": "desktop-macos",
+          "platform": "darwin-x64",
+          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.102019.zip",
+          "compressed": false,
+          "expect_zip": true,
+          "size": 763595143,
+          "sha256": "54162692a202708bc481ef4d525b65da935b5ae21c538a8d1f0789c5996c0fa6"
+        },
+        {
+          "name": "ChatGPT-win32-x64-26.1218.102019.msix",
+          "kind": "desktop-windows",
+          "platform": "win32-x64",
+          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix",
+          "compressed": false,
+          "expect_zip": false,
+          "size": 855219759,
+          "sha256": "616b57398349bc3585363302bf6033517cb80a796fa4b2ee545b9415c12f2fd4"
+        },
+        {
+          "name": "ChatGPT-win32-arm64-26.1218.102019.msix",
+          "kind": "desktop-windows",
+          "platform": "win32-arm64",
+          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-arm64.msix",
+          "compressed": false,
+          "expect_zip": false,
+          "size": 877831330,
+          "sha256": "eb99c9320c06798707ed5a8e2907d9c7f98effea852c9bbe1d180d00e69ec421"
+        },
+        {
+          "name": "ChatGPT-License-26.1218.102019.xml",
+          "kind": "desktop-windows-license",
+          "platform": "win32",
+          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-License.xml",
+          "compressed": false,
+          "expect_zip": false,
+          "size": 2621,
+          "sha256": "c26569dbc30c1f630d49a9bd305b6496b1a467319f495b21d1fc7919d3c0481a"
+        }
+      ]
+    },
     {
       "version": "26.1218.51550",
       "tag": "v26.1218.51550",
@@ -94,36 +212,6 @@
           "expect_zip": true,
           "size": 763598292,
           "sha256": "e6bdc0a5b4266bd04a023f5f6930dd4fee97dacd7087c6bb6917f8597efdfad1"
-        },
-        {
-          "name": "ChatGPT-win32-x64-26.1218.51550.msix",
-          "kind": "desktop-windows",
-          "platform": "win32-x64",
-          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix",
-          "compressed": false,
-          "expect_zip": false,
-          "size": 855231348,
-          "sha256": "c784cd8f3c195f21e593a54f6b918727a4b257af7b148655e08d5ada595d0bf4"
-        },
-        {
-          "name": "ChatGPT-win32-arm64-26.1218.51550.msix",
-          "kind": "desktop-windows",
-          "platform": "win32-arm64",
-          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-arm64.msix",
-          "compressed": false,
-          "expect_zip": false,
-          "size": 877867266,
-          "sha256": "0b848043e46a3eb009cb0b6f9529f3f542b3f7f1019c259edf95ad64ea07ae8a"
-        },
-        {
-          "name": "ChatGPT-License-26.1218.51550.xml",
-          "kind": "desktop-windows-license",
-          "platform": "win32",
-          "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-License.xml",
-          "compressed": false,
-          "expect_zip": false,
-          "size": 2621,
-          "sha256": "c26569dbc30c1f630d49a9bd305b6496b1a467319f495b21d1fc7919d3c0481a"
         }
       ]
     },
